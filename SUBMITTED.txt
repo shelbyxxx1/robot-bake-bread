@@ -1,0 +1,6 @@
+submission 01a286b0-684f-7619-aa08-12b56b1a1994
+competition u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef
+commit 2167bdd2e57d780071564dea3a60447ad94b4f99
+kit check 15 passed, 0 failed, 7 skipped
+owner view checked
+deadline 2026-12-20 07:01 WIB
